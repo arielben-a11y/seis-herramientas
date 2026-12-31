@@ -1,6 +1,8 @@
 # Seis herramientas para trabajar con Claude
 
-En español y gratis, por Ariel Ben.
+En español y gratis, por [Ariel Ben](https://claude.ai/u/arielben).
+
+**[Ver la página con ejemplos de cada una](https://claude.ai/artifact/VBDRNwHmYuoQkh6DXHcRAc)**
 
 - **Prompt builder:** Contás qué necesitás con tus palabras y te arma el pedido completo, con lo que un experto no dejaría afuera. [ZIP](zip/prompt-builder.zip)
 - **Protocolo anti IA:** Saca las frases que delatan a una IA y deja el texto como lo dirías vos en una llamada. [ZIP](zip/protocolo-anti-ia.zip)
