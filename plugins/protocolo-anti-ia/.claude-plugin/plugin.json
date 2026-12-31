@@ -1,0 +1,8 @@
+{
+  "name": "protocolo-anti-ia",
+  "version": "1.0.0",
+  "description": "Saca las frases que delatan a una IA y deja el texto como lo dirías vos en una llamada.",
+  "author": {
+    "name": "Ariel Ben"
+  }
+}

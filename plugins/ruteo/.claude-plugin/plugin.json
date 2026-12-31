@@ -1,0 +1,8 @@
+{
+  "name": "ruteo",
+  "version": "1.0.0",
+  "description": "Reparte el trabajo entre los modelos de Claude, para que el más capaz piense y el resto ejecute.",
+  "author": {
+    "name": "Ariel Ben"
+  }
+}

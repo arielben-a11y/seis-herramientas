@@ -1,0 +1,8 @@
+{
+  "name": "qa",
+  "version": "1.0.0",
+  "description": "Intenta romper lo que hiciste, te muestra qué falló y te dice si sale o no sale.",
+  "author": {
+    "name": "Ariel Ben"
+  }
+}
